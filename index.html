@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Siddhartha NV · Motion Designer</title>
+  <meta name="description" content="Siddhartha NV — motion designer making launch films, explainers and UI animation for SaaS and fintech products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=tanker@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true">
+    <svg viewBox="0 0 28 32" width="28" height="32"><path d="M3 2 L3 26 L9.5 20 L14 30 L18.5 28 L14 18.5 L23 18.5 Z" fill="#3B5BDB" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+  </div>
+
+  <nav class="nav">
+    <a href="#top">Home</a>
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero-kicker" data-reveal>turning still screens<br />into stories that move</p>
+
+      <h1 class="hero-title">
+        <span class="line line-1">
+          <span class="sticker sticker-with" data-float="1"><span>with</span></span>
+          <span class="grad-warm split">Timing, taste &amp;</span>
+        </span>
+        <span class="line line-2"><span class="grad-dim split">a little </span><span class="grad-lilac split">bounce</span></span>
+      </h1>
+
+      <!-- floating stickers (motion-design props) -->
+      <div class="prop prop-curve" data-float="2" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><rect x="2" y="2" width="116" height="116" rx="28" fill="url(#gC)"/><path d="M24 92 C 58 92, 52 28, 96 28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="24" cy="92" r="8" fill="#fff"/><circle cx="96" cy="28" r="8" fill="#fff"/><path d="M24 92 L58 92 M96 28 L52 28" stroke="rgba(255,255,255,.55)" stroke-width="2" stroke-dasharray="4 4"/><circle cx="58" cy="92" r="5" fill="#FFD166"/><circle cx="52" cy="28" r="5" fill="#FFD166"/><defs><linearGradient id="gC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7CFF"/><stop offset="1" stop-color="#3B5BDB"/></linearGradient></defs></svg>
+      </div>
+      <div class="prop prop-play" data-float="3" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="url(#gP)"/><path d="M48 38 L84 60 L48 82 Z" fill="#fff"/><ellipse cx="44" cy="30" rx="18" ry="9" fill="rgba(255,255,255,.35)" transform="rotate(-30 44 30)"/><defs><radialGradient id="gP" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FF9BB3"/><stop offset="1" stop-color="#E2557A"/></radialGradient></defs></svg>
+      </div>
+      <div class="prop prop-cursor" data-float="4" aria-hidden="true">
+        <svg viewBox="0 0 56 64"><path d="M6 4 L6 52 L19 40 L28 60 L37 56 L28 37 L46 37 Z" fill="#3B5BDB" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg>
+      </div>
+
+      <div class="divider" data-reveal>
+        <span></span>
+        <svg class="keyframe" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 L38 20 L20 38 L2 20 Z" /></svg>
+        <span></span>
+      </div>
+
+      <div class="frames">
+        <figure class="frame frame-a" data-reveal>
+          <img src="assets/img/me.jpg" alt="Siddhartha NV" />
+        </figure>
+        <figure class="frame frame-b" data-reveal>
+          <video src="assets/video/showreel.mp4" poster="assets/img/showreel-poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
+          <button class="frame-play" data-open="showreel" aria-label="Play showreel with sound">▶ Showreel</button>
+        </figure>
+        <div class="prop prop-key" data-float="2" aria-hidden="true">
+          <svg viewBox="0 0 80 80"><path d="M40 6 L74 40 L40 74 L6 40 Z" fill="url(#gK)" stroke="#fff" stroke-width="3"/><defs><linearGradient id="gK" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD166"/><stop offset="1" stop-color="#F08A4B"/></linearGradient></defs></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro" id="about">
+      <h2 class="display grad-warm split">Hi, I’m Siddhartha!</h2>
+      <p class="lead" data-reveal>
+        a <b>motion designer</b> making <b>launch films, explainers &amp; UI animation</b> for SaaS and fintech products.
+        I take static Figma screens and turn them into 30-second stories that move with purpose
+        (one camera, one hero move per scene, and an unhealthy obsession with easing curves).
+      </p>
+    </section>
+
+    <!-- LATEST PROJECTS -->
+    <section class="section" id="work">
+      <header class="section-head">
+        <h2 class="display grad-warm split">Latest projects</h2>
+        <p data-reveal>Product films crafted frame by frame at 60 fps, from storyboard to final render.</p>
+      </header>
+
+      <div class="projects">
+        <article class="project" data-reveal>
+          <button class="project-media" data-open="aurapay" aria-label="Play AuraPay film">
+            <video src="assets/video/aurapay.mp4" poster="assets/img/still-1.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
+            <span class="play-chip">▶ Watch with sound</span>
+          </button>
+          <div class="project-body">
+            <div class="project-title"><span class="year">2026</span><h3>AuraPay</h3><span class="arrow" aria-hidden="true">→</span></div>
+            <ul class="tags"><li>Launch film</li><li>Fintech</li><li>Product UI</li><li>60 FPS</li></ul>
+            <p>A 30-second launch film for an expense-tracking app: one continuous film camera, six scenes, and a ring wipe that opens and closes the story.</p>
+            <div class="stats"><span class="label">Specs</span><span class="stat"><i>↗</i><b>30s</b> Runtime</span><span class="stat"><i>↗</i><b>6</b> Scenes</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <button class="project-media" data-open="notara" aria-label="Play Notara film">
+            <video src="assets/video/notara.mp4" poster="assets/img/still-8.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
+            <span class="play-chip">▶ Watch with sound</span>
+          </button>
+          <div class="project-body">
+            <div class="project-title"><span class="year">2026</span><h3>Notara · AI Notes</h3><span class="arrow" aria-hidden="true">→</span></div>
+            <ul class="tags"><li>Concept</li><li>AI Product</li><li>Dark UI</li><li>2.5D</li></ul>
+            <p>A dark-UI launch concept for an AI meeting notetaker: streaming text, a listening waveform and punchy cuts locked to a 120 BPM track.</p>
+            <div class="stats"><span class="label">Specs</span><span class="stat"><i>↗</i><b>120</b> BPM grid</span><span class="stat"><i>↗</i><b>60</b> FPS</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <button class="project-media" data-open="healthnest" aria-label="Play HealthNest film">
+            <video src="assets/video/healthnest.mp4" poster="assets/img/still-4.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
+            <span class="play-chip">▶ Watch with sound</span>
+          </button>
+          <div class="project-body">
+            <div class="project-title"><span class="year">2026</span><h3>HealthNest</h3><span class="arrow" aria-hidden="true">→</span></div>
+            <ul class="tags"><li>Explainer</li><li>Voiceover</li><li>Health tech</li><li>Mobile UI</li></ul>
+            <p>A voice-led explainer for a doctor-booking app, with every shot cut to the voiceover’s word timings, from “too many choices” to booked.</p>
+            <div class="stats"><span class="label">Specs</span><span class="stat"><i>↗</i><b>48s</b> Runtime</span><span class="stat"><i>↗</i><b>12</b> Board frames</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <button class="project-media" data-open="paisa" aria-label="Play Paisa film">
+            <video src="assets/video/paisa.mp4" poster="assets/img/paisa-poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
+            <span class="play-chip">▶ Watch with sound</span>
+          </button>
+          <div class="project-body">
+            <div class="project-title"><span class="year">2025</span><h3>Paisa</h3><span class="arrow" aria-hidden="true">→</span></div>
+            <ul class="tags"><li>Launch film</li><li>Payments</li><li>Brand motion</li></ul>
+            <p>A brand-first launch for a rupee payments app, built from 20 style frames and a motion guide into one tight, upbeat cut.</p>
+            <div class="stats"><span class="label">Specs</span><span class="stat"><i>↗</i><b>20</b> Style frames</span><span class="stat"><i>↗</i><b>30s</b> Runtime</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DETAILS (side quests) -->
+    <section class="section">
+      <header class="section-head">
+        <h2 class="display grad-warm split">The details</h2>
+        <p data-reveal>Tiny interactions that make an interface feel alive.</p>
+      </header>
+      <div class="details">
+        <figure class="detail" data-reveal><video src="assets/video/d_click.mp4" muted loop playsinline preload="metadata" data-autoplay></video><figcaption><b>Click</b><span>Press &amp; release</span></figcaption></figure>
+        <figure class="detail" data-reveal><video src="assets/video/d_count.mp4" muted loop playsinline preload="metadata" data-autoplay></video><figcaption><b>Count-up</b><span>Numbers that land</span></figcaption></figure>
+        <figure class="detail" data-reveal><video src="assets/video/d_state.mp4" muted loop playsinline preload="metadata" data-autoplay></video><figcaption><b>State change</b><span>Before → after</span></figcaption></figure>
+        <figure class="detail" data-reveal><video src="assets/video/d_wipe.mp4" muted loop playsinline preload="metadata" data-autoplay></video><figcaption><b>Wipe</b><span>Scene handoff</span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- VISUALS -->
+    <section class="section visuals">
+      <header class="section-head">
+        <h2 class="display grad-warm split">Now some visuals</h2>
+        <p data-reveal>Frames pulled straight from the films.</p>
+      </header>
+      <div class="reel" data-dir="left">
+        <div class="reel-track">
+          <img src="assets/img/still-1.jpg" alt="AuraPay dashboard frame" loading="lazy" />
+          <img src="assets/img/still-3.jpg" alt="HealthNest doctor cards frame" loading="lazy" />
+          <img src="assets/img/still-5.jpg" alt="Paisa headline frame" loading="lazy" />
+          <img src="assets/img/still-8.jpg" alt="Notara action items frame" loading="lazy" />
+        </div>
+      </div>
+      <div class="reel" data-dir="right">
+        <div class="reel-track">
+          <img src="assets/img/still-2.jpg" alt="AuraPay budgets frame" loading="lazy" />
+          <img src="assets/img/still-4.jpg" alt="HealthNest booking frame" loading="lazy" />
+          <img src="assets/img/still-6.jpg" alt="Paisa insights frame" loading="lazy" />
+          <img src="assets/img/still-9.jpg" alt="Showreel AuraPay frame" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section">
+      <header class="section-head">
+        <h2 class="display grad-warm split">Experience</h2>
+        <p data-reveal>Every cut taught timing. Every layout taught taste. Motion is where they meet.</p>
+      </header>
+      <div class="folders">
+        <div class="folder" data-reveal style="--f1:#ffd59e;--f2:#f0a24b;--tab:#e08a2c">
+          <div class="folder-tab"></div>
+          <div class="folder-paper"></div>
+          <div class="folder-front"><span>Chapter 01</span></div>
+          <p>Video Editor<small>Freelance · cutting reels, YouTube videos &amp; promos for creators</small></p>
+        </div>
+        <div class="folder" data-reveal style="--f1:#ffb3c7;--f2:#e2557a;--tab:#c94468">
+          <div class="folder-tab"></div>
+          <div class="folder-paper"></div>
+          <div class="folder-front"><span>Chapter 02</span></div>
+          <p>Designer<small>Freelance · thumbnails, social posts &amp; brand visuals for small businesses</small></p>
+        </div>
+        <div class="folder" data-reveal style="--f1:#9fd0ff;--f2:#4f97e8;--tab:#3d7fd6">
+          <div class="folder-tab"></div>
+          <div class="folder-paper"></div>
+          <div class="folder-front"><span>Chapter 03 · Now</span></div>
+          <p>Motion Designer<small>Launch films &amp; UI animation for SaaS and fintech products</small></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="section tools-section">
+      <header class="section-head"><h2 class="display grad-warm split">Tools</h2></header>
+      <div class="marquee">
+        <ul class="marquee-track">
+          <li><span class="ico" style="--c:#9999FF">Ae</span>After Effects</li>
+          <li><span class="ico" style="--c:#3B5BDB">Rm</span>Remotion</li>
+          <li><span class="ico" style="--c:#F24E1E">Fg</span>Figma</li>
+          <li><span class="ico" style="--c:#D97757">Cc</span>Claude Code</li>
+          <li><span class="ico" style="--c:#22D3EE">Hf</span>HyperFrames</li>
+          <li><span class="ico" style="--c:#E2C6BB">11</span>ElevenLabs</li>
+          <li><span class="ico" style="--c:#9BE07A">Ff</span>FFmpeg</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h2 class="display grad-warm split">Let’s make it</h2>
+      <h2 class="display grad-lilac split">move</h2>
+      <div class="links" data-reveal>
+        <a href="https://www.instagram.com/siddhu.motion/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="mailto:siddharthacodespace@gmail.com">Email ↗</a>
+      </div>
+      <a class="cta-btn" href="mailto:siddharthacodespace@gmail.com?subject=Let%E2%80%99s%20make%20it%20move" data-reveal>Start a project</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="sig">
+      <img src="assets/img/me.jpg" alt="" />
+      <div><b>Siddhartha NV</b><span>Motion Designer</span></div>
+    </div>
+    <nav><a href="#work">Work</a><a href="https://www.instagram.com/siddhu.motion/" target="_blank" rel="noopener">Instagram</a><a href="mailto:siddharthacodespace@gmail.com">Email</a></nav>
+    <small>© 2026 Siddhartha NV</small>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close">✕</button>
+    <video controls playsinline></video>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
