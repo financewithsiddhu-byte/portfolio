@@ -85,6 +85,38 @@
       </header>
 
       <div class="projects">
+        <article class="project" data-reveal data-ratios>
+          <button class="project-media" data-open="spotify-16x9" aria-label="Play Spotify launch film">
+            <video src="assets/video/spotify-16x9.mp4" poster="assets/img/spotify-poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
+            <span class="play-chip">▶ Watch with sound</span>
+          </button>
+          <div class="ratio-switch" role="group" aria-label="Aspect ratio">
+            <button data-r="16x9" aria-pressed="true">16:9</button><button data-r="1x1" aria-pressed="false">1:1</button><button data-r="9x16" aria-pressed="false">9:16</button>
+          </div>
+          <div class="project-body">
+            <div class="project-title"><span class="year">2026</span><h3>Spotify · Discover Weekly</h3><span class="arrow" aria-hidden="true">→</span></div>
+            <ul class="tags"><li>Spec ad</li><li>Music</li><li>Product UI</li><li>3 formats</li></ul>
+            <p>An unofficial spec launch for Discover Weekly: same songs on repeat, an unanswered search, then 30 fresh tracks every Monday. Delivered in 16:9, 1:1 and 9:16 from one master.</p>
+            <div class="stats"><span class="label">Specs</span><span class="stat"><i>↗</i><b>30s</b> Runtime</span><span class="stat"><i>↗</i><b>3</b> Aspect ratios</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal data-ratios>
+          <button class="project-media" data-open="hnlaunch-16x9" aria-label="Play HealthNest launch film">
+            <video src="assets/video/hnlaunch-16x9.mp4" poster="assets/img/hnlaunch-poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
+            <span class="play-chip">▶ Watch with sound</span>
+          </button>
+          <div class="ratio-switch" role="group" aria-label="Aspect ratio">
+            <button data-r="16x9" aria-pressed="true">16:9</button><button data-r="1x1" aria-pressed="false">1:1</button><button data-r="9x16" aria-pressed="false">9:16</button>
+          </div>
+          <div class="project-body">
+            <div class="project-title"><span class="year">2026</span><h3>HealthNest · Launch</h3><span class="arrow" aria-hidden="true">→</span></div>
+            <ul class="tags"><li>Launch film</li><li>Health tech</li><li>2.5D UI</li><li>3 formats</li></ul>
+            <p>A 30-second launch where an oversized cursor finds, filters and books a verified doctor in one click. Each cutdown is re-laid out for its format, never cropped.</p>
+            <div class="stats"><span class="label">Specs</span><span class="stat"><i>↗</i><b>60</b> FPS master</span><span class="stat"><i>↗</i><b>3</b> Aspect ratios</span></div>
+          </div>
+        </article>
+
         <article class="project" data-reveal>
           <button class="project-media" data-open="aurapay" aria-label="Play AuraPay film">
             <video src="assets/video/aurapay.mp4" poster="assets/img/still-1.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
@@ -117,7 +149,7 @@
             <span class="play-chip">▶ Watch with sound</span>
           </button>
           <div class="project-body">
-            <div class="project-title"><span class="year">2026</span><h3>HealthNest</h3><span class="arrow" aria-hidden="true">→</span></div>
+            <div class="project-title"><span class="year">2026</span><h3>HealthNest · Explainer</h3><span class="arrow" aria-hidden="true">→</span></div>
             <ul class="tags"><li>Explainer</li><li>Voiceover</li><li>Health tech</li><li>Mobile UI</li></ul>
             <p>A voice-led explainer for a doctor-booking app, with every shot cut to the voiceover’s word timings, from “too many choices” to booked.</p>
             <div class="stats"><span class="label">Specs</span><span class="stat"><i>↗</i><b>48s</b> Runtime</span><span class="stat"><i>↗</i><b>12</b> Board frames</span></div>
@@ -150,6 +182,28 @@
         <figure class="detail" data-reveal><video src="assets/video/d_count.mp4" muted loop playsinline preload="metadata" data-autoplay></video><figcaption><b>Count-up</b><span>Numbers that land</span></figcaption></figure>
         <figure class="detail" data-reveal><video src="assets/video/d_state.mp4" muted loop playsinline preload="metadata" data-autoplay></video><figcaption><b>State change</b><span>Before → after</span></figcaption></figure>
         <figure class="detail" data-reveal><video src="assets/video/d_wipe.mp4" muted loop playsinline preload="metadata" data-autoplay></video><figcaption><b>Wipe</b><span>Scene handoff</span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- CAROUSELS -->
+    <section class="section carousels" id="carousels">
+      <header class="section-head">
+        <h2 class="display grad-warm split">Carousels</h2>
+        <p data-reveal>Field notes on how launch films get made. Tap a slide to read it.</p>
+      </header>
+      <div class="curve" aria-label="Carousel slides">
+        <div class="curve-stage">
+          <button class="curve-card" data-img="field-notes-01-01"><img src="assets/carousel/field-notes-01-01.jpg" alt="Field Notes 01, slide 1: Your app does 10 things. Your launch video gets 30 seconds." /></button>
+          <button class="curve-card" data-img="field-notes-01-02"><img src="assets/carousel/field-notes-01-02.jpg" alt="Slide 2: Start with one sentence." loading="lazy" /></button>
+          <button class="curve-card" data-img="field-notes-01-03"><img src="assets/carousel/field-notes-01-03.jpg" alt="Slide 3: Ten features. Show three." loading="lazy" /></button>
+          <button class="curve-card" data-img="field-notes-01-04"><img src="assets/carousel/field-notes-01-04.jpg" alt="Slide 4: Draw it before you animate it." loading="lazy" /></button>
+          <button class="curve-card" data-img="field-notes-01-05"><img src="assets/carousel/field-notes-01-05.jpg" alt="Slide 5: Every cut lands on the beat." loading="lazy" /></button>
+          <button class="curve-card" data-img="field-notes-01-06"><img src="assets/carousel/field-notes-01-06.jpg" alt="Slide 6: Nothing moves at one speed." loading="lazy" /></button>
+          <button class="curve-card" data-img="field-notes-01-07"><img src="assets/carousel/field-notes-01-07.jpg" alt="Slide 7: Show it working, not sitting there." loading="lazy" /></button>
+          <button class="curve-card" data-img="field-notes-01-08"><img src="assets/carousel/field-notes-01-08.jpg" alt="Slide 8: Paisa, 30 seconds." loading="lazy" /></button>
+          <button class="curve-card" data-img="field-notes-01-09"><img src="assets/carousel/field-notes-01-09.jpg" alt="Slide 9: Before your next launch checklist." loading="lazy" /></button>
+          <button class="curve-card" data-img="field-notes-01-10"><img src="assets/carousel/field-notes-01-10.jpg" alt="Slide 10: Launching something? Let's make it move." loading="lazy" /></button>
+        </div>
       </div>
     </section>
 
@@ -246,6 +300,7 @@
   <div class="lightbox" hidden>
     <button class="lightbox-close" aria-label="Close">✕</button>
     <video controls playsinline></video>
+    <img alt="" hidden />
   </div>
 
   <script src="main.js"></script>
