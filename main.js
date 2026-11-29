@@ -60,7 +60,9 @@
   // Lightbox: films with sound, or a full-size carousel slide.
   const lb = document.querySelector(".lightbox");
   const lbv = lb.querySelector("video");
-  const lbi = lb.querySelector("img");
+  const lbi = document.createElement("img");
+  lbi.hidden = true;
+  lb.appendChild(lbi);
   const show = () => { lb.hidden = false; requestAnimationFrame(() => lb.classList.add("open")); };
   const open = (name) => {
     lbi.hidden = true; lbv.hidden = false;
